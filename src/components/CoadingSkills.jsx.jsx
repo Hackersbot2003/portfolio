@@ -15,14 +15,14 @@ function CoadingSkills() {
     <div className="bg-black text-white  flex flex-col justify-between items-center    px-0 md:px-0 py-5">
       <h2 className="text-4xl absolute  font-[cinzel] font-medium justify-center text-[#e3ca85]">
         MY SKILLS <br />
-        <span className="text-white text-[28px] ">coading skills</span>
+        <span className="text-white text-[28px] ">coding skills</span>
       </h2>
 
       <main className="flex flex-col md:flex-row items-center justify-between px-8 py-16 ">
         <div className="mx-0  md:mx-12">
           <p className="text-sm md:text-lg p-0 md:px-10 leading-relaxed mt-5 md:font-[15px] font-[22px] font-[montserrat]">
             A skilled <span className="text-[#e3ca85]">Web Developer</span> with
-            expertise in the <span className="text-[#e3ca85]">MERN stack <br/> </span>{" "}
+             expertise in the <span className="text-[#e3ca85]">MERN stack <br/> </span>{" "}
             and proficiency in <span className="text-[#e3ca85]">Python</span>{" "}
             and its libraries.
             <br/>
